@@ -68,7 +68,19 @@ in
                     owner = "robshan5";
                     repo = "magma-nvim";
                     rev = "main";
-                    sha256 = "sjb/bDaSTJhA08+k6FknICgQ8UUT7z95Nr/B2dhnTr8="; # will fail first time, then fill in
+                    sha256 = "sjb/bDaSTJhA08+k6FknICgQ8UUT7z95Nr/B2dhnTr8=";
+                };
+            })
+
+            (pkgs.vimUtils.buildVimPlugin {
+                pname = "jnvim";
+                version = "latest";
+
+                src = pkgs.fetchFromGitHub {
+                    owner = "robshan5";
+                    repo = "jnvim";
+                    rev = "main";
+                    sha256 = "sjb/bDaSTJhA08+k6FknICgQ8UUT7z95Nr/B2dhnTr8=";
                 };
             })
         ];

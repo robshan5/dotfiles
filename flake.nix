@@ -6,6 +6,7 @@
         # Release channels. These track the current NixOS stable release and are
         # independent of vars.stateVersion (which must stay at the install-time value).
         nixpkgs.url = "nixpkgs/nixos-26.05";
+        nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
         home-manager.url = "github:nix-community/home-manager/release-26.05";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
         zen-browser = {

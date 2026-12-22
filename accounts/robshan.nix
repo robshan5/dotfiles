@@ -79,6 +79,8 @@ in
         file
         hdparm
         gptfdisk
-        proton-vpn
+
+        # unstable
+        inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.proton-vpn-cli
     ] ++ themeFonts;
 }

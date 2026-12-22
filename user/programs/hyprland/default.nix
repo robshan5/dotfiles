@@ -89,7 +89,6 @@ in
                 { match.class = "transmission-gtk"; workspace = "5"; }
             ];
 
-            # hyprpaper and dunst are started by their own systemd user units
             on = {
                 _args = [
                     "hyprland.start"
@@ -100,6 +99,7 @@ in
                           hl.exec_cmd("playerctld daemon")
                           hl.exec_cmd("nm-applet --indicator")
                           hl.exec_cmd("blueman-applet")
+                          hl.exec_cmd("protonvpn connect")
                         end
                     '')
                 ];

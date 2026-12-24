@@ -80,6 +80,9 @@ in
         hdparm
         gptfdisk
 
+        #college shit
+        weka
+
         # unstable
         inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.proton-vpn-cli
     ] ++ themeFonts;
